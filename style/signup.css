@@ -1,0 +1,210 @@
+
+  *{
+    Margin: 0;
+    Padding: 0;
+    Box-sizing: border-box;
+    Font-family: Georgia, Times, serif;
+    font-weight: bold;
+  }
+  .logo img{
+    Width: 100%;
+    Height: 80px;
+    Margin-left: 5px;
+    Cursor: pointer;
+  }
+ 
+  Header{
+    Position: fixed;
+    Top:0 ;
+    Left: 0;
+    height: 80px;
+    Width: 100%;
+    Padding: 20px 100px;
+    Display: flex;
+    background: black;
+    Justify-content: space-between;
+    Align-items: center;
+    z-index: 99;
+  }
+  .navigation a{
+    Position:relative;
+    Font-size: 1.1em;
+    Color: white;
+    Text-decoration: none;
+    Font-weight: 500;
+    Margin-left: 40px;
+    transition: .5s;
+  }
+  .navigation a:hover{
+    color: rgb(196, 115, 83);
+  }
+  .navigation .btnLogin-popup{
+    Width: 130px;
+    Height: 50px;
+    Background: transparent;
+    Outline: none;
+    Cursor: pointer;
+    Font-size:1.1em;
+    Color: white;
+    Font-weight: 500;
+    Margin-left: 40px;
+    Transition: .5s;
+  }
+  .navigation .btnLogin-popup:hover{
+    Color: rgb(196, 115, 83);
+  }
+  .wrapper{
+    Position: relative;
+    margin-top: 40px;
+    Width: 400px;
+    Height: 400px;
+    Background: transparent;
+    Border: 2px solid rgba(255,255,255,0.5);
+    Border-radius: 20px;
+    Backdrop-filter:blur(20px);
+    Box-shadow: 0 0 30px rgba(0,0,0,.5);
+    Display: flex;
+    Justify-content: center;
+    Align-items: center;
+    Overflow: hidden;
+    Transform: scale(0);
+    Transition:transform .5s ease, height .2s ease;
+  }
+  .wrapper.active{
+    height: 520px;
+  }
+  .wrapper.active-popup{
+    Transform: scale(1);
+  }
+  .wrapper .icon-close{
+    Position: absolute;
+    Top: 0;
+    Right: 0;
+    Width: 45px;
+    Height: 45px;
+    Background: white;
+    Font-size: 2em;
+    Color: black;
+    Display: flex;
+    Justify-content: center;
+    Align-items: center;
+    Border-bottom-left-radius: 20px;
+    Cursor: pointer;
+    z-index: 1;
+  }
+  .wrapper .form-box{
+    Width: 100%;
+    Padding: 40px;
+  }
+  .wrapper .form-box.login{
+    Transition: transform .18s ease;
+    Transform: translateX(0);
+  }
+  .wrapper.active .form-box.login{
+    Transition: none;
+    Transform: translateX(-400px);
+  }
+  .wrapper .form-box.register{
+    Position: absolute;
+    Transition: none;
+    Transform: translateX(400px);
+  }
+  .wrapper.active .form-box.register{
+    Transition: transform .18s ease;
+    Transform: translateX(0);
+  }
+  .form-box h2{
+    Font-size: 2em;
+    Color: white;
+    Text-align: center;
+  }
+  .input-box{
+    Position: relative;
+    Width: 100%;
+    Height: 50px;
+    Border-bottom: 2px solid white;
+    Margin: 30px 0;
+  }
+  .input-box label{
+    Position: absolute;
+    Top: 50%;
+    Left: 5px;
+    Transform: translateY(-50%);
+    Color: white;
+    Font-size: 1em;
+    Font-weight: 500;
+    Pointer-events: none;
+    Transition: .5s;
+  }
+  .input-box input:focus ~ label,
+  .input-box input:valid ~ label{
+    Top: -5px;
+  }
+  .input-box input{
+    Width: 100%;
+    Height: 100%;
+    Background: transparent;
+    Border: none;
+    Outline: none;
+    Font-size: 1em;
+    Padding:0 35px 0 5px;
+    Color: white;
+    Font-weight: 600;
+  }
+  .input-box .icon{
+    Position: absolute;
+    right: 8px;
+    Color: white;
+    Font-size: 1.2em;
+    Line-height: 57px;
+  }
+  .remember-forget{
+    Font-size: .9em;
+    Color: white;
+    Font-weight: 500;
+    Margin: -15px 0 15px;
+    Display: flex;
+    Justify-content: space-between;
+  }
+  .remember-forget label input{
+    Accent-color: white;
+    Margin-right: 3px;
+  }
+  .remember-forget a{
+    Color: white;
+    Text-decoration: none;
+  }
+  .remember-forget a:hover{
+    Text-decoration: underline;
+  }
+  .btn{
+    Width: 100%;
+    Height: 45px;
+    Border-radius: 6px;
+    Background: white;
+    color: rgb(196, 115, 83);
+    Border: none;
+    Outline: none;
+    Cursor: pointer;
+    Font-size: 1.2em;
+    Font-weight: 500;
+  }
+  .btn:hover{
+    background: rgb(196, 115, 83);
+    color: white;
+  }
+  .login-register{
+    Font-size: .9em;
+    Color: white;
+    Text-align: center;
+    Font-weight: 500;
+    Margin: 25px 0 10px;
+  }
+  .login-register p a{
+    Color: white;
+    Text-decoration: none;
+    Font-weight: 600;
+  }
+  .login-register p a:hover{
+    Text-decoration: underline;
+  }

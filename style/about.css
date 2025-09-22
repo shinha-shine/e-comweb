@@ -1,0 +1,205 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Georgia, "Times New Roman", Times, serif;
+    }
+
+.navbar {
+  height: 80px;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+
+    .logo img {
+      height: 60px;
+    }
+
+    .menu ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+    }
+
+    .menu ul li a,
+    .navbar a {
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      letter-spacing: 1px;
+    }
+
+    .menu ul li a:hover,
+    .navbar a:hover {
+      color: rgb(196, 115, 83);
+      transition: 0.3s;
+    }
+
+    .about-section {
+      padding: 50px 20px;
+    }
+
+    .about-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .about-title h2 {
+      font-size: 36px;
+      font-weight: bold;
+      color: black;
+    }
+
+    .about-title span {
+      color: rgb(196, 115, 83);
+    }
+
+    .about-title p {
+      font-weight: bold;
+      color: black;
+      font-size: 16px;
+    }
+
+    .about-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .about-text {
+      flex: 1 1 50%;
+      padding: 20px;
+    }
+
+    .about-text h3 {
+      color: rgb(196, 115, 83);
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .about-text p {
+      margin-top: 15px;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #333;
+      text-align: justify;
+    }
+
+    .about-video {
+      flex: 1 1 45%;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .about-video video {
+      width: 100%;
+      max-width: 500px;
+      border: 10px solid white;
+      border-radius: 10px;
+    }
+
+    .social-icons {
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .social-icons a i {
+      font-size: 24px;
+      margin: 0 10px;
+      color: white;
+      background: black;
+      padding: 10px;
+      border-radius: 50%;
+      transition: 0.4s;
+    }
+
+    .social-icons a i:hover {
+      background: white;
+    }
+
+    .social-icons .bx.bxl-facebook-circle:hover { color: #1877f2; }
+    .social-icons .bx.bxl-youtube:hover { color: red; }
+    .social-icons .bx.bxl-pinterest:hover { color: rgb(223, 44, 74); }
+
+    .cta-button {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .cta-button a button {
+      background-color: white;
+      color: rgb(196, 115, 83);
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 30px;
+      box-shadow: 0 0 5px rgb(196, 115, 83), 0 0 25px rgb(196, 115, 83);
+      transition: 0.4s;
+    }
+
+    .cta-button a button:hover {
+      background-color: rgb(196, 115, 83);
+      color: white;
+      box-shadow: 0 0 10px rgb(196, 115, 83), 0 0 50px rgb(196, 115, 83);
+    }
+
+    .highlight-box {
+      position: absolute; 
+      text-align: center;
+      background: white;
+      width: 35%;
+      margin: 40px auto;
+      padding: 8px 27px;
+      font-size: 1.8rem;
+      font-weight: bold;
+      mix-blend-mode: screen;
+      border-radius: 8px;
+      top: 50%; 
+      left:75.5%;
+      transform: translate(-50%, -50%);
+      cursor: pointer;
+      z-index: 1;
+    }
+
+    @media (max-width: 768px) {
+      .about-content {
+        flex-direction: column;
+      }
+
+      .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+      }
+
+      .navbar .menu ul {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .navbar a {
+        margin-top: 10px;
+      }
+
+      .about-title h2 {
+        font-size: 28px;
+      }
+
+      .highlight-box {
+        font-size: 1.2rem;
+        padding: 8px 27px;
+      }
+    }
