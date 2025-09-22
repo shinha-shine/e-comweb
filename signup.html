@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login | ShinezCraft
+  </title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css?family=Poppins:wght@300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="shortcut icon" href="p1logo.png" type="image/x-icon">
+  <link rel="stylesheet" href="style/signup.css">
+</head>
+<style>
+   Body{
+    Display: flex;
+    Justify-content: center;
+    Align-items: center;
+    Min-height: 100vh;
+    Background:url(Pics/PicS/signup.webp);
+    Background-repeat: no-repeat;
+    Background-size: cover;
+    Background-position: center;
+  }
+</style>
+<body>
+<header>
+  <div class="logo">
+    <img src="logo2.png" alt="Logo" style="cursor: pointer;">
+  </div>
+    <nav class="navigation">
+      <a href="index.html" target="_self">Home </a>
+      <a href="About.html" target="_self">About </a>
+      <a href="contact.html" target="_self">Contact</a>
+      <a href="categories.html" target="_self">Categories </a>
+      <a href="products.html" target="_self">Products </a>
+      <a href="review.html" target="_self">Review</a>
+      <button class="btnLogin-popup">Login</button>
+    </nav>
+  </div>
+</header>
+
+<div class="wrapper">
+  <span class="icon-close">
+    <i class='bx bx-x'></i>
+  </span>
+
+  <div class="form-box login">
+    <h2>Login</h2>
+    <form action="#">
+      <div class="input-box">
+        <span class="icon">
+          <i class='bx bxs-envelope'></i>
+        </span>
+        <input type="email" required>
+        <label>Email</label>
+      </div>
+      <div class="input-box">
+        <span class="icon">
+          <i class='bx bxs-lock-alt'></i>
+        </span>
+        <input type="password" required>
+        <label>Password</label>
+      </div>
+      <div class="remember-forget">
+        <label><input type="checkbox">
+        Remember me</label>
+        <a href="#">Forget Password</a>
+      </div>
+      <button type="submit" class="btn" onclick="alert('Login Successfully')">Login</button>
+      <div class="login-register">
+        <p>Don't have an account? <a href="#" 
+          class="register-link">Register</a></p>
+      </div>
+    </form>
+  </div>
+
+  <div class="form-box register">
+    <h2>Registration</h2>
+    <form action="#">
+      <div class="input-box">
+        <span class="icon">
+          <i class='bx bxs-user'></i>
+        </span>
+        <input type="username" required>
+        <label>Username</label>
+      </div>
+      <div class="input-box">
+        <span class="icon">
+          <i class='bx bxs-envelope'></i>
+        </span>
+        <input type="email" required>
+        <label>Email</label>
+      </div>
+      <div class="input-box">
+        <span class="icon">
+          <i class='bx bxs-lock-alt'></i>
+        </span>
+        <input type="password" required>
+        <label>Password</label>
+      </div>
+      <div class="remember-forget">
+        <label><input type="checkbox">
+          I agree to th terms & conditions
+        </label>
+      </div>
+      <button type="submit" class="btn" onclick="alert('Registration Successfully')">Register</button>
+      <div class="login-register">
+        <p>Already have an account? <a href="#" 
+          class="login-link">Login</a></p>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+
+  const wrapper = document.querySelector
+  ('.wrapper');
+  const loginLink = document.querySelector
+  ('.login-link');
+  const registerLink = document.querySelector
+  ('.register-link');
+  const btnPopup = document.querySelector
+  ('.btnLogin-popup');
+  const iconClose = document.querySelector
+  ('.icon-close');
+
+  registerLink.addEventListener('click' , ()=>{
+    wrapper.classList.add('active');
+  });
+
+  loginLink.addEventListener('click' , ()=>{
+      wrapper.classList.remove('active');
+  });
+
+  btnPopup.addEventListener('click' , ()=>{
+      wrapper.classList.add('active-popup');
+  });
+
+  iconClose.addEventListener('click' , ()=>{
+      wrapper.classList.remove('active-popup');
+  });
+</script>
+
+</body>
+</html>
+
+ 
